@@ -1,0 +1,6 @@
+{
+  "name": "The City // Project Moon Codex",
+  "description": "Interactive cyberpunk-dystopian codex and lore archive for Project Moon's 'The City' (Lobotomy Corp, Library of Ruina, Limbus Company). Features Wings & Singularities, the Hazard Codex, and interactive audio-tactile mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
