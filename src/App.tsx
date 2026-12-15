@@ -1357,6 +1357,10 @@ export default function App() {
             </div>
           </div>
         </div>
+
+        <div className="max-w-7xl mx-auto mt-10 pt-6 border-t border-neutral-900 text-center text-[11px] text-neutral-500 leading-relaxed">
+          본 사이트는 Project Moon의 비공식 팬메이드 웹사이트이며, 사용된 모든 설정과 용어의 저작권은 Project Moon에 있습니다.
+        </div>
       </footer>
 
       {/* 모달 1 : 머리, 눈, 발톱 기밀 파일 */}
